@@ -11,6 +11,7 @@ Mythra Work is a small desktop app for opening, installing and updating the Myth
 - **Mythra Ledger**
 - **Mythra Quill**
 - **Mythra Harness**
+- **Agent Relay**
 
 Download it once and every app is one click away. Apps you have are ready to **Open**. Apps you don't have yet can be installed with **Install**, and **Update** shows up when a new version is out. If an app isn't available for your computer yet, Mythra Work tells you plainly instead of offering a download that won't work.
 
@@ -18,7 +19,7 @@ Mythra Work keeps itself up to date too.
 
 ## Download
 
-**[Get the latest version](https://github.com/m17h/Mythra-Work-Releases/releases/latest)**
+**[Get the latest version](https://github.com/m17h/Mythra-Work-Updates/releases/latest)**
 
 - **Windows**: download the `.exe` installer (the file ending in `-setup.exe`) and run it.
 - **macOS**: download the `.dmg`, open it and drag **Mythra Work** into **Applications**.
@@ -40,4 +41,4 @@ An internet connection is needed to check for, download and install apps.
 
 This repository only hosts the Mythra Work downloads and update files. The source code is private.
 
-Found a bug or have an idea? [Open an issue](https://github.com/m17h/Mythra-Work-Releases/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/m17h/Mythra-Work-Updates/issues).
