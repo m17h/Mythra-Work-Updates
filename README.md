@@ -37,6 +37,19 @@ An internet connection is needed to check for, download and install apps.
 
 **Windows:** if the installer isn't code-signed yet, Windows SmartScreen may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 
+## Privacy
+
+Mythra Work has no account and doesn't collect personal information. It checks GitHub for new versions of your apps and downloads them from there.
+
+Starting with version 0.2.0, when Mythra Work installs or updates an app, it sends one anonymous count to mythra.work. The count includes:
+
+- the app's name
+- its version
+- whether you're on Windows or macOS
+- whether it was a new install or an update
+
+Your name, files and what you do in your apps aren't included. Your IP address isn't stored, and the count can't be traced back to you. It only lets us see how many people install each app.
+
 ## About this repository
 
 This repository only hosts the Mythra Work downloads and update files. The source code is private.
